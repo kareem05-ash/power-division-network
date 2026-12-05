@@ -1,0 +1,30 @@
+; Top Design: "Power_dividor_lib:cell_1:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="Power_dividor_lib:cell_1:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+L:L1  N__11 N__7 L=281.3 pH Noise=yes  
+L:L3  N__7 N__6 L=397.9 pH Noise=yes  
+L:L2  N__13 N__6 L=281.3 pH Noise=yes  
+L:L4  N__11 N__13 L=397.9 pH Noise=yes  
+C:C1  0 N__11 C=384.2 fF 
+C:C2  0 N__7 C=384.2 fF 
+C:C3  0 N__6 C=384.2 fF 
+C:C4  0 N__13 C=384.2 fF 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=15 GHz Stop=25 GHz Step=0.05 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:Term1  N__11 0 Num=1 Z=50 Ohm Noise=yes 
+Port:Term4  N__13 0 Num=4 Z=50 Ohm Noise=yes 
+Port:Term2  N__7 0 Num=2 Z=50 Ohm Noise=yes 
+Port:Term3  N__6 0 Num=3 Z=50 Ohm Noise=yes 

@@ -1,0 +1,20 @@
+
+hpeesofsim (*) 610.shp Aug 20 2024, MINT version 5
+    (64-bit windows built: Tue Aug 20, 2024 21:40:41 +0000)
+
+
+***** Simulation started at Sun Dec  6 00:50:07 2026
+      Running on host: "Zico"
+      In Directory: "D:\projects\Power_dividor\data"
+      Process ID: 25528
+
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Topology correction added to 4 branches
+
+
+SP SP1[1] <Power_dividor_lib:cell_1:schematic>   freq=(15 GHz->25 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     1.44 seconds.
+
