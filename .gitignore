@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Demo output generated from the synthetic examples (not project results)
+results/example/
+
+# Keep exported data, results/final, report and layout files tracked.
+# Large ADS workspace folders are usually not worth versioning; remove this line if your team shares workspaces via git.
+*_wrk/

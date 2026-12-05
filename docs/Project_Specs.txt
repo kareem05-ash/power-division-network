@@ -1,0 +1,11 @@
+It's required to design a power division network that divides the power among 2 loads satisfying the following specs at 20 GHz:
+- Input and output matching
+- Isolation between output ports
+- Equal power division ratio
+- Orthogonal phase relation between output signals
+
+The network is to be designed using
+1. Lumped components
+2. Microstrip lines
+
+Compare the performance of both implementations, supporting your comparison with relevant results and comments. 
